@@ -1,3 +1,4 @@
 name = "projekti-im"
 main = "index.js" # Sigurohu që ky emër përputhet me file-in tënd kryesor
+
 compatibility_date = "2024-03-02"
